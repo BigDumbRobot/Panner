@@ -503,7 +503,7 @@ bool PtslClient::connect (juce::String& error)
         versionRevision = (int) versionReply.body.getProperty ("version_revision", 0);
     }
 
-    auto registration = send (registerConnection, object ({ { "company_name", "Anti-Music" },
+    auto registration = send (registerConnection, object ({ { "company_name", "Big Dumb Robot" },
                                                             { "application_name", "Anti-Music Spatial Panner" } }));
 
     if (! registration.ok)

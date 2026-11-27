@@ -23,11 +23,11 @@ endif()
 
 juce_add_plugin(Panner
     PRODUCT_NAME "Anti-Music Spatial Panner"
-    COMPANY_NAME "Anti-Music"
+    COMPANY_NAME "Big Dumb Robot"
     # Anti-Music plugin icon: stencil bass clef with glasses and mohawk.
     ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/assets/icons/plugin-icon.png"
     BUNDLE_ID com.antimusic.panner
-    PLUGIN_MANUFACTURER_CODE Antm
+    PLUGIN_MANUFACTURER_CODE Bdrb
     PLUGIN_CODE Pann
     FORMATS ${PANNER_FORMATS}
     IS_SYNTH FALSE

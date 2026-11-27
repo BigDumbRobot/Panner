@@ -1442,18 +1442,18 @@ void PannerEditor::timerCallback()
     pad.setLive (position, step);
 }
 
-/** The stencil mark from the plugin icon (clef, glasses, mohawk), coloured like a sunset sun:
+/** The transparent robot head, coloured like a sunset sun:
     yellow to pink, with widening dark bands across its lower part. heightPx is the image
     height; the width follows the mark's shape. */
 static juce::Image makeSunLogo (int heightPx)
 {
     using namespace vapor;
-    const auto icon = juce::ImageCache::getFromMemory (BinaryData::pluginicon_png, BinaryData::pluginicon_pngSize);
+    const auto icon = juce::ImageCache::getFromMemory (BinaryData::robothead1024_png, BinaryData::robothead1024_pngSize);
 
     if (! icon.isValid())
         return {};
 
-    const juce::Rectangle<int> mark (330, 170, 370, 520); // the mark's area in the 1024px icon
+    const juce::Rectangle<int> mark (90, 155, 850, 660); // trim the transparent margin around the 1024 px master
     const int h = heightPx;
     const int wPx = juce::roundToInt ((float) h * (float) mark.getWidth() / (float) mark.getHeight());
     const auto src = icon.getClippedImage (mark).rescaled (wPx, h, juce::Graphics::highResamplingQuality);
@@ -1509,7 +1509,7 @@ void PannerEditor::paint (juce::Graphics& g)
     g.setGradientFill (sky);
     g.fillAll();
 
-    // The Anti-Music stencil as the sunset sun, rising out of the horizon.
+    // The Big Dumb Robot stencil as the sunset sun, rising out of the horizon.
     {
         juce::Graphics::ScopedSaveState save (g);
         g.reduceClipRegion (header.withX (0).withWidth ((int) w));
@@ -1565,7 +1565,7 @@ void PannerEditor::paint (juce::Graphics& g)
     auto titleArea = header.reduced (20, 10).toFloat();
     g.setFont (font (12.0f, true, 0.45f));
     g.setColour (cyan);
-    g.drawText ("ANTI-MUSIC", titleArea.removeFromTop (16.0f), juce::Justification::bottomLeft);
+    g.drawText ("BIG DUMB ROBOT", titleArea.removeFromTop (16.0f), juce::Justification::bottomLeft);
 
     const auto bigTitle = titleArea.withTrimmedTop (2.0f);
     g.setFont (font (32.0f, true, 0.08f).italicised());

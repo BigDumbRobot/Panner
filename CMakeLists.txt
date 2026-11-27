@@ -22,11 +22,11 @@ if(APPLE)
 endif()
 
 juce_add_plugin(Panner
-    PRODUCT_NAME "Anti-Music Spatial Panner"
+    PRODUCT_NAME "Panner"
     COMPANY_NAME "Big Dumb Robot"
-    # Anti-Music plugin icon: stencil bass clef with glasses and mohawk.
+    # Big Dumb Robot plug-in icon.
     ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/assets/icons/plugin-icon.png"
-    BUNDLE_ID com.antimusic.panner
+    BUNDLE_ID com.bigdumbrobot.panner
     PLUGIN_MANUFACTURER_CODE Bdrb
     PLUGIN_CODE Pann
     FORMATS ${PANNER_FORMATS}
@@ -45,8 +45,8 @@ target_sources(Panner PRIVATE
     Source/PtslClient.cpp
     Source/DriftPrompt.cpp)
 
-# The editor cuts the stencil mark out of the icon for its header.
-juce_add_binary_data(PannerAssets SOURCES assets/icons/plugin-icon.png)
+# The editor uses the transparent stencil in its header.
+juce_add_binary_data(PannerAssets SOURCES assets/icons/robot-head-1024.png)
 
 target_compile_definitions(Panner PUBLIC
     JUCE_WEB_BROWSER=0

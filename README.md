@@ -1,8 +1,8 @@
-# Anti-Music Spatial Panner
+# Panner
 
-**by Anti-Music.** Free and open source.
+**by Big Dumb Robot.** Free and open source.
 
-Anti-Music Spatial Panner ("Panner" below) is a sequenced, tempo-synced Atmos panner (AAX / VST3 / AU) built to close the gap the Dolby Atmos Music Panner leaves open: programmed movement that you can print with an **offline bounce**, without sitting through a real-time pass into the Dolby Renderer.
+Panner is a sequenced, tempo-synced Atmos panner (AAX / VST3 / AU) built to close the gap the Dolby Atmos Music Panner leaves open: programmed movement that you can print with an **offline bounce**, without sitting through a real-time pass into the Dolby Renderer.
 
 ## Status: early prototype
 

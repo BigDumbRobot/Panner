@@ -504,7 +504,7 @@ bool PtslClient::connect (juce::String& error)
     }
 
     auto registration = send (registerConnection, object ({ { "company_name", "Big Dumb Robot" },
-                                                            { "application_name", "Anti-Music Spatial Panner" } }));
+                                                            { "application_name", "Panner" } }));
 
     if (! registration.ok)
     {
